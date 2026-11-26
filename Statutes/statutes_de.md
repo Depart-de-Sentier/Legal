@@ -10,11 +10,12 @@ Der Verein wird auf unbestimmte Zeit gegründet.
 
 Der Verein bezweckt:
 
-- Unterstützung von Open-Source-Software für die Nachhaltigkeitsbewertung
+- Unterstützung von Open-Source-Software, -Methoden und -Daten für die Nachhaltigkeitsbewertung
 - Organisation von Konferenzen und Veranstaltungen zu Open-Source-Software für die Nachhaltigkeitsbewertung
 - Förderung des öffentlichen Engagements und der Aufklärung über Nachhaltigkeitsbewertung, Bürgerwissenschaft, Datentransparenz, Nachhaltigkeit und offene Wissenschaft
 - Unterstützung des aktiven Engagements der Bürger bei der Überwachung, Interpretation und Verwaltung des persönlichen Energie- und Materialverbrauchs
 - Erleichterung des wissenschaftlichen Austauschs über offene Wissenschaft für die Nachhaltigkeitsbewertung
+- Durchführung eigener wissenschaftlicher Forschung zur Nachhaltigkeitsbewertung
 
 Der Verein verfolgt keine Erwerbszwecke. Die Organe sind ehrenamtlich tätig. 
 
@@ -27,6 +28,8 @@ Zur Verfolgung des Vereinszweckes verfügt der Verein über folgende Mittel:
 - Subventionen
 - Erträge aus Leistungsvereinbarungen
 - Spenden und Zuwendungen aller Art
+
+Die Mittel des Vereins sind dauernd und unwiderruflich ausschliesslich den in Art. 2 festgelegten Zwecken gewidmet. An Mitglieder werden keine Gewinne oder sonstigen geldwerten Vorteile ausgeschüttet.
 
 Die Mitgliederbeiträge werden jährlich durch die Mitgliederversammlung festgesetzt. Ehrenmitglieder und amtierende Vorstandsmitglieder sind vom Beitrag befreit.
 
@@ -152,7 +155,7 @@ Für die Schulden des Vereins haftet nur das Vereinsvermögen. Eine persönli
 
 Die Auflösung des Vereins kann von einer ordentlichen oder ausserordentlichen Mitgliederversammlung mit einer Mehrheit von 80 Prozent der anwesenden oder vertretenen Stimmberechtigten beschlossen werden.
 
-Bei einer Auflösung des Vereins fällt das Vereinsvermögen an eine steuerbefreite Organisation welche den gleichen oder einen ähnlichen Zweck verfolgt. Die Verteilung des Vereinsvermögens unter den Mitgliedern ist ausgeschlossen.
+Im Falle einer Auflösung werden Gewinn und Kapital einer anderen wegen Gemeinnützigkeit oder der Verfolgung öffentlicher Zwecke steuerbefreiten juristischen Person mit Sitz in der Schweiz zugewendet, die den gleichen oder einen ähnlichen Zweck verfolgt. Die Verteilung des Vereinsvermögens unter den Mitgliedern ist ausgeschlossen.
 
 ## 14. Inkrafttreten
 
@@ -163,6 +166,7 @@ Sie wurden seither wie folgt geändert; die Änderungen dieser Statuten traten m
 - Mitgliederversammlung vom 19.05.2023: Änderung von Artikel 8
 - Ausserordentliche Mitgliederversammlung vom 16.10.2025: Änderung von Artikel 8
 - Mitgliederversammlung vom 24.09.2026: Änderung der Artikel 8, 9, 10, 11 und 13
+- Ausserordentliche Mitgliederversammlung vom 26.11.2026: Änderung der Artikel 2, 3 und 13
 
 Datum, Ort: 01.02.2022, 5223 Riniken
 
@@ -182,15 +186,15 @@ Aktuariat
 
 ---
 
-Die Änderungen wurden an der Mitgliederversammlung vom 24.09.2026 beschlossen.
+Die letzten Änderungen wurden an der ausserordentlichen Mitgliederversammlung vom 26.11.2026 beschlossen.
 
-Karin Treyer
+Xiaojin Zhang
 
 Vorsitz
 
 Datum, Ort: ______________________
 
-Mélanie Douziech
+Karin Treyer
 
 Protokollführung
 

@@ -14,11 +14,12 @@ The Association is created for an indefinite period of time.
 
 The Association is created to:
 
-- Support open source software for sustainability assessment
+- Support open source software, methods and data for sustainability assessment
 - Organize conferences and events on open source software for sustainability assessment
 - Promote public engagement and education on sustainability assessment, citizen science, data transparency, sustainability, and open science
 - Support active citizen engagement in monitoring, interpreting, and managing personal energy and material use
 - Facilitate scientific interchange on open science for sustainability assessment
+- Conduct its own scientific research on sustainability assessment
 
 The Association has no profit purposes. Membership in organs of the association is unpaid.
 
@@ -31,6 +32,8 @@ In order to pursue the purpose of the Association, the Association has the follo
 - Subsidies
 - Income from service agreements
 - Donations and grants of all kinds
+
+The Association's funds are permanently and irrevocably dedicated exclusively to the purposes set out in Article 2. No profits or other monetary benefits are distributed to members.
 
 The membership fees are determined annually by the General Assembly. Honorary members and acting members of the Board are exempt from the membership fee.
 
@@ -156,7 +159,7 @@ Only the Association's assets are liable for the debts of the Association. Membe
 
 The dissolution of the Association may be resolved by an ordinary or extraordinary General Assembly with a majority of 80 percent of those entitled to vote who are present or represented.
 
-In the event of dissolution of the Association, the assets of the Association shall be distributed to a tax-exempt organization pursuing the same or a similar purpose. The distribution of the Association's assets among the members is excluded.
+In the event of dissolution of the Association, profit and capital shall be transferred to another legal entity with its seat in Switzerland that is tax-exempt because of public-benefit or public purposes and pursues the same or a similar purpose. The distribution of the Association's assets among the members is excluded.
 
 ## 14. Entry into force
 
@@ -167,6 +170,7 @@ They have since been amended as follows; amendments to these statutes entered in
 - General Assembly of 19.05.2023: amendment to Article 8
 - Extraordinary General Assembly of 16.10.2025: amendment to Article 8
 - General Assembly of 24.09.2026: amendments to Articles 8, 9, 10, 11 and 13
+- Extraordinary General Assembly of 26.11.2026: amendments to Articles 2, 3 and 13
 
 Date, place: 01.02.2022, 5223 Riniken
 
@@ -186,15 +190,15 @@ Actuary
 
 ---
 
-The amendments were adopted at the General Assembly of 24.09.2026.
+The latest amendments were adopted at the Extraordinary General Assembly of 26.11.2026.
 
-Karin Treyer
+Xiaojin Zhang
 
 Chair
 
 Date, place: ______________________
 
-Mélanie Douziech
+Karin Treyer
 
 Minute-taker
 
